@@ -91,3 +91,16 @@ Movie.where("movies.title ILIKE :q", q: '%brian%').count
 rake searchkick:reindex CLASS=Movie
 Movie.reindex
 ```
+
+links uteis:
+
+https://opensearch.org/
+
+https://aws.amazon.com/pt/what-is/opensearch/
+
+https://github.com/opensearch-project/opensearch-ruby
+
+https://github.com/ankane/searchkick
+
+https://medium.com/@FrankGoortani/opensearch-vs-elasticsearch-a-comprehensive-comparison-in-2025-aff5a8533422
+
